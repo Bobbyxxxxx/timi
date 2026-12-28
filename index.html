@@ -1,0 +1,1163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>
+      Your First Plot – A Beginner's Guide to Buying Land in Nigeria
+    </title>
+    <meta
+      name="description"
+      content="Know what to check before you pay for land in Nigeria. A beginner-friendly eBook by Timilehin Aladetuyi, Founder of TUYI Realty."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --forest: #0c2a1b;
+        --leaf: #1f5a35;
+        --paper: #f0f4ea;
+        --sage: #dfe8d6;
+        --ink: #11261b;
+        --mute: #4a5e51;
+        --gold: #f0b43f;
+        --gold-lt: #ffc95c;
+        --serif: "DM Serif Display", Georgia, serif;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font:
+          400 18px/1.65 "DM Sans",
+          system-ui,
+          sans-serif;
+        color: var(--ink);
+        background: var(--paper);
+        overflow-x: clip;
+        -webkit-font-smoothing: antialiased;
+      }
+      img {
+        display: block;
+        max-width: 100%;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--serif);
+        font-weight: 400;
+        line-height: 1.08;
+        letter-spacing: -0.01em;
+        text-wrap: balance;
+      }
+      h2 {
+        font-size: clamp(32px, 4.4vw, 52px);
+        margin-bottom: 22px;
+      }
+      .wrap {
+        width: min(1120px, 100% - 40px);
+        margin-inline: auto;
+      }
+      section {
+        padding: clamp(64px, 8vw, 108px) 0;
+      }
+      .dark {
+        background: var(--forest);
+        color: #d5e1d3;
+      }
+      .dark h1,
+      .dark h2,
+      .dark h3 {
+        color: #fff;
+      }
+      :focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 3px;
+      }
+
+      /* Buttons */
+      .btn {
+        position: relative;
+        overflow: hidden;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        background: var(--gold);
+        color: #1c1503;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 1.2;
+        text-decoration: none;
+        text-align: center;
+        padding: 19px 32px;
+        border-radius: 8px;
+        box-shadow:
+          0 5px 0 #a8741a,
+          0 16px 30px -10px rgba(240, 180, 63, 0.55);
+        transition:
+          transform 0.15s,
+          box-shadow 0.15s,
+          background 0.2s;
+      }
+      .btn:hover {
+        background: var(--gold-lt);
+        transform: translateY(-2px);
+        box-shadow:
+          0 7px 0 #a8741a,
+          0 20px 34px -10px rgba(240, 180, 63, 0.6);
+      }
+      .btn:active {
+        transform: translateY(3px);
+        box-shadow: 0 2px 0 #a8741a;
+      }
+      .btn:after {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 45%;
+        left: -70%;
+        background: linear-gradient(
+          100deg,
+          transparent,
+          rgba(255, 255, 255, 0.65),
+          transparent
+        );
+        transform: skewX(-20deg);
+        animation: shine 4.5s ease-in-out infinite;
+      }
+      .btn svg {
+        width: 20px;
+        height: 20px;
+        flex: none;
+        transition: transform 0.2s;
+      }
+      .btn:hover svg {
+        transform: translateX(4px);
+      }
+      @keyframes shine {
+        0%,
+        65% {
+          left: -70%;
+        }
+        90%,
+        100% {
+          left: 140%;
+        }
+      }
+      .note {
+        font-size: 15px;
+        margin-top: 18px;
+        opacity: 0.85;
+      }
+
+      /* Header */
+      header {
+        position: absolute;
+        inset: 0 0 auto;
+        z-index: 5;
+        padding: 20px 0;
+        color: #fff;
+      }
+      header .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .logo {
+        font: 400 23px/1 var(--serif);
+      }
+      header .btn {
+        font-size: 15px;
+        padding: 12px 20px;
+        box-shadow: 0 3px 0 #a8741a;
+      }
+
+      /* Hero */
+      .hero {
+        padding: 0;
+        width: calc(100vw + 1px);
+        min-height: calc(100vh + 1px);
+        min-height: calc(100dvh + 1px);
+        display: flex;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+        background: radial-gradient(
+          ellipse at 76% 45%,
+          #1d4d32 0%,
+          var(--forest) 62%
+        );
+      }
+      .hero:before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        background-size: 56px 56px;
+        mask-image: linear-gradient(100deg, transparent 25%, #000 80%);
+      }
+      .hero .wrap {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 40px;
+        align-items: center;
+        padding: 112px 0 72px;
+      }
+      .hero h1 {
+        font-size: clamp(42px, 5.6vw, 76px);
+      }
+      .hero p.lead {
+        font-size: clamp(18px, 1.6vw, 21px);
+        max-width: 31em;
+        margin: 24px 0 34px;
+      }
+      .enter > * {
+        animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+      }
+      .enter > :nth-child(2) {
+        animation-delay: 0.12s;
+      }
+      .enter > :nth-child(3) {
+        animation-delay: 0.24s;
+      }
+      .enter > :nth-child(4) {
+        animation-delay: 0.34s;
+      }
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(22px);
+        }
+      }
+
+      /* Survey plan + book (signature) */
+      .plot {
+        position: relative;
+        aspect-ratio: 1;
+        width: min(500px, 100%);
+        margin-inline: auto;
+        display: grid;
+        place-items: center;
+      }
+      .plot svg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        overflow: visible;
+      }
+      .edge {
+        fill: rgba(240, 180, 63, 0.07);
+        stroke: var(--gold);
+        stroke-width: 2;
+        stroke-dasharray: 1;
+        stroke-dashoffset: 1;
+        animation: draw 2.2s 0.3s ease-in-out forwards;
+      }
+      @keyframes draw {
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+      .peg {
+        fill: var(--forest);
+        stroke: #fff;
+        stroke-width: 2.5;
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pop 0.4s both;
+      }
+      @keyframes pop {
+        from {
+          transform: scale(0);
+        }
+      }
+      .plot text {
+        fill: #a9c2b0;
+        font:
+          500 12px "DM Sans",
+          sans-serif;
+      }
+      .book {
+        position: relative;
+        width: min(220px, 44%);
+        aspect-ratio: 2/3;
+        container-type: inline-size;
+        background: linear-gradient(145deg, #17452c, #06160d);
+        border-radius: 4px 12px 12px 4px;
+        border-left: 7px solid #040f09;
+        color: #fff;
+        box-shadow:
+          -18px 26px 46px rgba(0, 0, 0, 0.5),
+          inset 4px 0 10px rgba(255, 255, 255, 0.12);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 26px 22px;
+      }
+      .book .tag {
+        font-size: 6cqw;
+        font-weight: 700;
+        color: var(--gold);
+      }
+      .book .t {
+        font: 400 17cqw/1 var(--serif);
+        margin: 12px 0;
+      }
+      .book .t:after {
+        content: "";
+        display: block;
+        width: 44px;
+        height: 3px;
+        background: var(--gold);
+        margin-top: 14px;
+      }
+      .book .s {
+        font-size: 6.2cqw;
+        line-height: 1.45;
+        color: #c7d6c9;
+      }
+      .book .a {
+        font-size: 5.6cqw;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        padding-top: 12px;
+      }
+      .plot .book {
+        animation: float 6s ease-in-out infinite;
+      }
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(-8px) rotate(-2deg);
+        }
+        50% {
+          transform: translateY(8px) rotate(0);
+        }
+      }
+
+      /* Checks before paying */
+      .risk {
+        display: grid;
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: clamp(36px, 6vw, 80px);
+        align-items: start;
+      }
+      .risk > div:first-child p {
+        color: var(--mute);
+        max-width: 28em;
+      }
+      .checks {
+        list-style: none;
+        background: #fff;
+        border-radius: 14px;
+        padding: 8px 28px;
+        box-shadow: 0 24px 50px -30px rgba(12, 42, 27, 0.45);
+      }
+      .checks li {
+        display: grid;
+        grid-template-columns: 36px 1fr;
+        gap: 16px;
+        padding: 22px 0;
+        border-bottom: 1px solid var(--sage);
+      }
+      .checks li:last-child {
+        border: 0;
+      }
+      .checks i {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: var(--gold);
+        display: grid;
+        place-items: center;
+        font:
+          700 19px/1 "DM Sans",
+          sans-serif;
+        font-style: normal;
+      }
+      .checks b {
+        display: block;
+        font: 400 23px/1.25 var(--serif);
+      }
+      .checks span {
+        color: var(--mute);
+        font-size: 16px;
+      }
+
+      /* Author */
+      .split {
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: clamp(36px, 6vw, 80px);
+        align-items: center;
+      }
+      .photo {
+        width: 100%;
+        aspect-ratio: 4/5;
+        object-fit: cover;
+        border-radius: 200px 200px 10px 10px;
+        background: var(--leaf);
+      }
+      .split p + p {
+        margin-top: 1em;
+      }
+      .sign {
+        font: 400 26px/1.2 var(--serif);
+        color: var(--gold);
+      }
+      .sign small {
+        display: block;
+        font:
+          400 15px/1.6 "DM Sans",
+          sans-serif;
+        color: #a9c2b0;
+      }
+
+      /* Chapters */
+      .head {
+        max-width: 640px;
+        margin-bottom: 44px;
+      }
+      .head p {
+        color: var(--mute);
+      }
+      .chapters {
+        list-style: none;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        column-gap: 40px;
+        counter-reset: c;
+      }
+      .chapters li {
+        counter-increment: c;
+        border-top: 2px solid rgba(31, 90, 53, 0.25);
+        padding: 22px 0 34px;
+        position: relative;
+      }
+      .chapters li:after {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: -2px;
+        height: 2px;
+        width: 0;
+        background: var(--leaf);
+        transition: width 0.35s;
+      }
+      .chapters li:hover:after {
+        width: 100%;
+      }
+      .chapters li:before {
+        content: "Chapter " counter(c);
+        font-size: 14px;
+        font-weight: 700;
+        color: #8a5c08;
+      }
+      .chapters h3 {
+        font-size: 24px;
+        margin: 8px 0;
+      }
+      .chapters p {
+        font-size: 16px;
+        color: var(--mute);
+        line-height: 1.55;
+      }
+      .center {
+        text-align: center;
+        margin-top: 20px;
+      }
+
+      /* Fit */
+      .fit {
+        background: var(--sage);
+      }
+      .fit .split {
+        align-items: center;
+      }
+      .ticks {
+        list-style: none;
+        margin: 8px 0 34px;
+      }
+      .ticks li {
+        position: relative;
+        padding: 11px 0 11px 36px;
+      }
+      .ticks li:before {
+        content: "";
+        position: absolute;
+        left: 4px;
+        top: 18px;
+        width: 14px;
+        height: 8px;
+        border: solid var(--leaf);
+        border-width: 0 0 3px 3px;
+        transform: rotate(-45deg);
+      }
+      .fit .photo {
+        border-radius: 10px;
+        aspect-ratio: 1;
+      }
+
+      /* Offer */
+      .offer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: clamp(32px, 6vw, 80px);
+        align-items: center;
+      }
+      .card {
+        background: var(--paper);
+        color: var(--ink);
+        border-radius: 18px;
+        padding: clamp(28px, 4vw, 44px);
+        box-shadow:
+          0 0 0 6px rgba(240, 180, 63, 0.35),
+          0 40px 70px -30px #000;
+      }
+      .card h3 {
+        color: var(--ink);
+        font-size: 30px;
+      }
+      .price {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        margin: 16px 0 4px;
+      }
+      .price strong {
+        font: 400 clamp(58px, 7vw, 76px)/1 var(--serif);
+        color: var(--forest);
+      }
+      .price s {
+        font-size: 24px;
+        color: var(--mute);
+      }
+      .card .ticks {
+        margin: 12px 0 28px;
+      }
+      .card .btn {
+        width: 100%;
+      }
+      .card .note {
+        text-align: center;
+      }
+
+      /* FAQ */
+      .faq {
+        max-width: 760px;
+      }
+      .faq h2 {
+        text-align: center;
+      }
+      details {
+        border-bottom: 1px solid rgba(31, 90, 53, 0.3);
+      }
+      summary {
+        list-style: none;
+        cursor: pointer;
+        position: relative;
+        padding: 22px 48px 22px 0;
+        font: 400 22px/1.3 var(--serif);
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary:after {
+        content: "+";
+        position: absolute;
+        right: 6px;
+        top: 50%;
+        translate: 0 -50%;
+        font:
+          400 30px/1 "DM Sans",
+          sans-serif;
+        color: #a8741a;
+        transition: rotate 0.25s;
+      }
+      details[open] summary:after {
+        rotate: 45deg;
+      }
+      details p {
+        padding: 0 40px 24px 0;
+        color: var(--mute);
+        animation: rise 0.35s;
+      }
+
+      .last {
+        text-align: center;
+      }
+      .last h2 {
+        max-width: 17em;
+        margin-inline: auto;
+      }
+      .last p {
+        margin-bottom: 34px;
+      }
+      footer {
+        background: #06150d;
+        color: #8fa596;
+        font-size: 14px;
+        padding: 28px 20px;
+        text-align: center;
+      }
+      .sticky {
+        display: none;
+      }
+
+      .js .rv {
+        opacity: 0;
+        transform: translateY(20px);
+        transition:
+          opacity 0.6s,
+          transform 0.6s;
+      }
+      .js .rv.in {
+        opacity: 1;
+        transform: none;
+      }
+
+      @media (max-width: 900px) {
+        .hero .wrap,
+        .risk,
+        .split,
+        .offer {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .hero .wrap {
+          padding-top: 100px;
+        }
+        .plot {
+          width: min(380px, 92%);
+        }
+        .chapters {
+          grid-template-columns: 1fr 1fr;
+        }
+        .split .photo {
+          max-width: 440px;
+          margin-inline: auto;
+        }
+      }
+      @media (max-width: 640px) {
+        body {
+          font-size: 17px;
+        }
+        header .btn {
+          display: none;
+        }
+        .hero .btn,
+        .last .btn,
+        .fit .btn,
+        .center .btn {
+          display: flex;
+          width: 100%;
+        }
+        .chapters {
+          grid-template-columns: 1fr;
+        }
+        .checks {
+          padding: 4px 20px;
+        }
+        .sticky {
+          display: block;
+          position: fixed;
+          inset: auto 0 0;
+          z-index: 20;
+          background: rgba(12, 42, 27, 0.97);
+          padding: 12px 16px calc(14px + env(safe-area-inset-bottom));
+          translate: 0 120%;
+          visibility: hidden;
+          transition:
+            translate 0.3s,
+            visibility 0.3s;
+        }
+        .sticky.on {
+          translate: 0 0;
+          visibility: visible;
+        }
+        .sticky .btn {
+          display: flex;
+          padding: 15px;
+        }
+        footer {
+          padding-bottom: 110px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *:before,
+        *:after {
+          animation: none !important;
+          transition: none !important;
+        }
+        html {
+          scroll-behavior: auto;
+        }
+        .edge {
+          stroke-dashoffset: 0;
+        }
+        .js .rv {
+          opacity: 1;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <script>
+      document.body.classList.add("js");
+    </script>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path
+          d="M4 12h15M13 5l7 7-7 7"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+    </svg>
+
+    <header>
+      <div class="wrap">
+        <span class="logo">TUYI Realty</span>
+        <a
+          class="btn buy"
+          href="https://selar.com/l9488809ve"
+          target="_blank"
+          rel="noopener"
+          >Get the book</a
+        >
+      </div>
+    </header>
+
+    <main>
+      <section class="hero dark">
+        <div class="wrap">
+          <div class="enter">
+            <h1>Know what you're buying before you pay for land.</h1>
+            <p class="lead">
+              <em>Your First Plot</em> is a beginner's guide to buying land in
+              Nigeria: who can sell it, which documents matter and what to
+              verify first.
+            </p>
+            <div>
+              <a
+                class="btn buy"
+                href="https://selar.com/l9488809ve"
+                target="_blank"
+                rel="noopener"
+                >Get your copy for ₦4,999 <svg><use href="#arrow" /></svg
+              ></a>
+            </div>
+            <p class="note">
+              Digital eBook. Instant access after payment through Selar.
+            </p>
+          </div>
+          <div class="plot">
+            <svg viewBox="0 0 500 500" aria-hidden="true">
+              <path
+                class="edge"
+                pathLength="1"
+                d="M62 92 L412 40 L462 402 L96 460 Z"
+              />
+              <circle
+                class="peg"
+                style="animation-delay: 0.3s"
+                cx="62"
+                cy="92"
+                r="8"
+              />
+              <circle
+                class="peg"
+                style="animation-delay: 0.9s"
+                cx="412"
+                cy="40"
+                r="8"
+              />
+              <circle
+                class="peg"
+                style="animation-delay: 1.5s"
+                cx="462"
+                cy="402"
+                r="8"
+              />
+              <circle
+                class="peg"
+                style="animation-delay: 2.1s"
+                cx="96"
+                cy="460"
+                r="8"
+              />
+              <text
+                x="237"
+                y="52"
+                text-anchor="middle"
+                transform="rotate(-8.5 237 52)"
+              >
+                Who owns it?
+              </text>
+              <text
+                x="452"
+                y="221"
+                text-anchor="middle"
+                transform="rotate(82 452 221)"
+              >
+                Under acquisition?
+              </text>
+              <text
+                x="282"
+                y="450"
+                text-anchor="middle"
+                transform="rotate(-9 282 450)"
+              >
+                Which documents?
+              </text>
+              <text
+                x="64"
+                y="276"
+                text-anchor="middle"
+                transform="rotate(-84.7 64 276)"
+              >
+                Any dispute?
+              </text>
+            </svg>
+            <div
+              class="book"
+              role="img"
+              aria-label="Your First Plot book cover"
+            >
+              <div>
+                <div class="tag">TUYI Realty Guide</div>
+                <div class="t">Your<br />First<br />Plot</div>
+                <div class="s">
+                  A Beginner's Guide to Buying Land in Nigeria
+                </div>
+              </div>
+              <div class="a">Timilehin Aladetuyi</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap risk">
+          <div class="rv">
+            <h2>Having the money isn't the same as knowing how to buy.</h2>
+            <p>
+              A nice location and a convincing agent can't protect you. These
+              problems can cost you your savings if you only find them after
+              paying.
+            </p>
+          </div>
+          <ul class="checks rv">
+            <li>
+              <i>!</i>
+              <div>
+                <b>The seller has no right to sell</b
+                ><span>Paying someone does not make the land yours.</span>
+              </div>
+            </li>
+            <li>
+              <i>!</i>
+              <div>
+                <b>Family disputes and rival claims</b
+                ><span
+                  >Other people may say the same plot belongs to them.</span
+                >
+              </div>
+            </li>
+            <li>
+              <i>!</i>
+              <div>
+                <b>Government acquisition</b
+                ><span
+                  >The land may fall within an area with restrictions.</span
+                >
+              </div>
+            </li>
+            <li>
+              <i>!</i>
+              <div>
+                <b>Documents that don't protect you</b
+                ><span>A stack of papers can prove less than you think.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="dark">
+        <div class="wrap split">
+          <img
+            class="photo rv"
+            src="https://images.pexels.com/photos/11174197/pexels-photo-11174197.jpeg?auto=compress&cs=tinysrgb&w=900"
+            alt="Surveyor in a hard hat studying site plans in a field"
+            loading="lazy"
+          />
+          <div class="rv">
+            <h2>Why I wrote this book</h2>
+            <p>
+              In my years in Nigerian real estate, I've seen many people who
+              genuinely want to own land rely almost entirely on what an agent
+              tells them.
+            </p>
+            <p>
+              They don't know which questions to ask or what to investigate.
+              Sometimes they only learn what they should have known after their
+              money is gone.
+            </p>
+            <p>
+              So I put together the lessons I believe every first-time land
+              buyer in Nigeria should understand. It won't make you a property
+              lawyer, but it will make you a better prepared buyer.
+            </p>
+            <p class="sign" style="margin-top: 28px">
+              Timilehin Aladetuyi<small>Founder, TUYI Realty</small>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="head rv">
+            <h2>What you'll learn inside</h2>
+            <p>
+              Plain English, built around how land is actually bought and sold
+              in Nigeria.
+            </p>
+          </div>
+          <ol class="chapters rv">
+            <li>
+              <h3>Land ownership</h3>
+              <p>How customary and statutory ownership work.</p>
+            </li>
+            <li>
+              <h3>Types of land</h3>
+              <p>What land classifications mean for you as a buyer.</p>
+            </li>
+            <li>
+              <h3>Property documents</h3>
+              <p>What each document actually represents.</p>
+            </li>
+            <li>
+              <h3>Land verification</h3>
+              <p>How to investigate ownership claims before you pay.</p>
+            </li>
+            <li>
+              <h3>Government acquisition</h3>
+              <p>What it is and the restrictions it can place on land.</p>
+            </li>
+            <li>
+              <h3>Surveys and legal steps</h3>
+              <p>The role of survey plans, land registries and lawyers.</p>
+            </li>
+            <li>
+              <h3>Agents and sellers</h3>
+              <p>How to deal with them and handle negotiations.</p>
+            </li>
+            <li>
+              <h3>The money side</h3>
+              <p>The extra costs beyond the price of the land.</p>
+            </li>
+            <li>
+              <h3>Completing the purchase</h3>
+              <p>How to finish well and protect your interest afterwards.</p>
+            </li>
+          </ol>
+          <div class="center">
+            <a
+              class="btn buy"
+              href="https://selar.com/l9488809ve"
+              target="_blank"
+              rel="noopener"
+              >Get all nine chapters <svg><use href="#arrow" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="fit">
+        <div class="wrap split">
+          <div class="rv">
+            <h2>This book is for you if</h2>
+            <ul class="ticks">
+              <li>You're planning to buy your first plot.</li>
+              <li>You're saving for land but don't understand the process.</li>
+              <li>You're already talking to agents or viewing properties.</li>
+              <li>You want to invest but can't yet judge a property offer.</li>
+              <li>You're tired of blindly trusting whatever you're shown.</li>
+            </ul>
+            <a
+              class="btn buy"
+              href="https://selar.com/l9488809ve"
+              target="_blank"
+              rel="noopener"
+              >Get your copy <svg><use href="#arrow" /></svg
+            ></a>
+          </div>
+          <img
+            class="photo rv"
+            src="https://images.pexels.com/photos/7489120/pexels-photo-7489120.jpeg?auto=compress&cs=tinysrgb&w=900"
+            alt="Couple reviewing property papers with an agent"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <section class="dark" id="buy">
+        <div class="wrap offer">
+          <div class="rv">
+            <h2>Learn before the mistake, not from it.</h2>
+            <p>
+              Land can take years of saving. Spend a little on understanding it
+              before you spend a lot on buying it.
+            </p>
+          </div>
+          <div class="card rv">
+            <h3>Your First Plot (eBook)</h3>
+            <div class="price">
+              <strong>₦4,999</strong><s aria-label="Was 8,450 naira">₦8,450</s>
+            </div>
+            <ul class="ticks">
+              <li>Instant digital access after payment</li>
+              <li>Written for the Nigerian market</li>
+              <li>Beginner-friendly explanations</li>
+              <li>Read on phone, tablet or computer</li>
+            </ul>
+            <a
+              class="btn buy"
+              href="https://selar.com/l9488809ve"
+              target="_blank"
+              rel="noopener"
+              >Buy your copy now <svg><use href="#arrow" /></svg
+            ></a>
+            <p class="note">Payment is completed on Selar.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap faq rv">
+          <h2>Questions people ask</h2>
+          <details open>
+            <summary>Is it specifically about Nigeria?</summary>
+            <p>
+              Yes. It covers Nigerian ownership practices, customary land
+              arrangements, documentation and verification, not general advice
+              from other countries.
+            </p>
+          </details>
+          <details>
+            <summary>Do I need any real estate knowledge?</summary>
+            <p>
+              No. It was written for beginners, with property terms broken down
+              into simple explanations.
+            </p>
+          </details>
+          <details>
+            <summary>Does it explain land documents?</summary>
+            <p>
+              Yes. It introduces the important documents, what they're for and
+              what to look out for. It also covers verification, survey plans,
+              land registries and when to involve professionals.
+            </p>
+          </details>
+          <details>
+            <summary>What if I'm not ready to buy yet?</summary>
+            <p>
+              That's a good time to read it. You get to understand the process
+              and prepare before money is on the line.
+            </p>
+          </details>
+          <details>
+            <summary>How will I receive the book?</summary>
+            <p>
+              It's a digital eBook. Once your payment goes through on Selar, you
+              get electronic access. There's no physical delivery to wait for.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="dark last">
+        <div class="wrap rv">
+          <h2>Before you invest in land, invest in understanding it.</h2>
+          <p>Your First Plot by Timilehin Aladetuyi</p>
+          <a
+            class="btn buy"
+            href="https://selar.com/l9488809ve"
+            target="_blank"
+            rel="noopener"
+            >Get your copy for ₦4,999 <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="yr">2026</span> TUYI Realty. All rights reserved.
+    </footer>
+
+    <div class="sticky" id="stk">
+      <a
+        class="btn buy"
+        href="https://selar.com/l9488809ve"
+        target="_blank"
+        rel="noopener"
+        >Get your copy for ₦4,999</a
+      >
+    </div>
+
+    <script>
+      var SELAR = "https://selar.com/l9488809ve";
+      document.querySelectorAll("a.buy").forEach((a) => (a.href = SELAR));
+      document.getElementById("yr").textContent = new Date().getFullYear();
+      const rv = document.querySelectorAll(".rv");
+      if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver(
+          (es) =>
+            es.forEach((e) => {
+              if (e.isIntersecting) {
+                e.target.classList.add("in");
+                io.unobserve(e.target);
+              }
+            }),
+          { threshold: 0.08 },
+        );
+        rv.forEach((el) => io.observe(el));
+      } else rv.forEach((el) => el.classList.add("in"));
+      const stk = document.getElementById("stk"),
+        hero = document.querySelector(".hero"),
+        buy = document.getElementById("buy");
+      function sk() {
+        const r = buy.getBoundingClientRect();
+        stk.classList.toggle(
+          "on",
+          scrollY > hero.offsetHeight * 0.6 &&
+            !(r.top < innerHeight && r.bottom > 0),
+        );
+      }
+      addEventListener("scroll", sk, { passive: true });
+      addEventListener("resize", sk);
+      sk();
+    </script>
+  </body>
+</html>
